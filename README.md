@@ -2,9 +2,16 @@
 
 Fertige macOS-App für den persönlichen Incode-Dienstplan – mit Kalender, Statistiken, Exporten und optionalen Telegram-Meldungen.
 
-**Version 1.9.0 · macOS 14+ · Intel und Apple Silicon**
+**Version 1.9.1 · macOS 14+ · Intel und Apple Silicon**
 
 **[Aktuelle App herunterladen](https://github.com/manueloberberger/rkk-dienstplan-downloads/releases/latest)** · [Alle Veröffentlichungen](https://github.com/manueloberberger/rkk-dienstplan-downloads/releases)
+
+## Neu in 1.9.1
+
+App und lokaler Telegram-Dienst erkennen eine abgelaufene Sitzung auch dann,
+wenn Incode zunächst nur den Benutzernamen abfragt. Sie melden sich einmal neu
+an und wiederholen den Abruf. Bei manueller Installation den laufenden Bot
+vor dem Austausch stoppen und danach wieder starten.
 
 ## Installation
 
